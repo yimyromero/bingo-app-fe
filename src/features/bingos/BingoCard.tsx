@@ -57,7 +57,7 @@ const BingoCard = ({
         p: 2,
         mb: 2,
         transition: 'box-shadow 0.2s, border-color 0.2s',
-        '&:hover': { boxShadow: 2, borderColor: 'primary.main' },
+        '&:hover': { boxShadow: 0, borderColor: 'primary.light' },
       }}
     >
       <Stack
